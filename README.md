@@ -43,6 +43,7 @@
 |------|-------------|---------|--------|
 | [Dify](https://dify.ai) | LLM app development platform — RAG pipelines, AI agents, and production API in one self-hosted install | Apache-2.0 | [GitHub](https://github.com/langgenius/dify) |
 | [n8n](https://n8n.io) | Workflow automation with 400+ integrations and native AI nodes — self-host or cloud | Fair-code | [GitHub](https://github.com/n8n-io/n8n) |
+| [ProPR](https://propr.dev/) | Self-hosts coding-agent orchestration for GitHub with Docker and Git worktrees per task; model requests still go to the configured AI provider | Apache-2.0 | [GitHub](https://github.com/integry/propr) |
 | [Flowise](https://flowiseai.com) | Drag-and-drop LLM flow builder built on LangChain — no code required | Apache-2.0 | [GitHub](https://github.com/FlowiseAI/Flowise) |
 | [Langflow](https://langflow.org) | Visual LangChain and LlamaIndex pipeline builder — export to Python | MIT | [GitHub](https://github.com/langflow-ai/langflow) |
 | [PrivateGPT](https://privategpt.dev) | Ask questions about your documents — 100% local, no data leaves your machine | Apache-2.0 | [GitHub](https://github.com/zylon-ai/private-gpt) |
