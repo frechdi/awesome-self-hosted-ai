@@ -72,6 +72,7 @@
 
 | Tool | Description | License | GitHub |
 |------|-------------|---------|--------|
+| [Agent Barn](https://agentbarn.dev) | Self-hosted AI agent control plane — per-agent costs, access controls, and an audit log of every conversation and tool call | Apache-2.0 | [GitHub](https://github.com/aai-labs/agent-barn) |
 | [Langfuse](https://langfuse.com) | Open-source LLM observability — traces, evals, prompt management, and cost tracking | MIT | [GitHub](https://github.com/langfuse/langfuse) |
 | [Phoenix (Arize)](https://phoenix.arize.com) | AI observability for LLMs and ML models — experiment tracking and hallucination detection | Elastic-2.0 | [GitHub](https://github.com/Arize-ai/phoenix) |
 | [PromptLayer](https://promptlayer.com) | Prompt versioning, A/B testing, and request logging for LLM apps | Proprietary | — |
@@ -136,3 +137,4 @@ Contributions welcome! Please read the [contributing guidelines](CONTRIBUTING.md
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 
 To the extent possible under law, the contributors have waived all copyright and related rights to this work.
+
