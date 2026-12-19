@@ -49,6 +49,7 @@
 | [Cheshire Cat](https://cheshirecat.ai) | AI agent framework — custom memory, plugins, and REST API out of the box | GPL-3.0 | [GitHub](https://github.com/cheshire-cat-ai/core) |
 | [Lobe Chat](https://lobehub.com/chat) | Extensible AI chat platform — plugin system, knowledge base, multi-model | Apache-2.0 | [GitHub](https://github.com/lobehq/lobe-chat) |
 | [BerriAI LiteLLM](https://litellm.ai) | Unified API proxy for 100+ LLM providers — OpenAI-compatible, with load balancing and spend tracking | MIT | [GitHub](https://github.com/BerriAI/litellm) |
+| [ai-panel](https://github.com/ai-dashboad/ai-panel) | MIT-licensed self-hosted AI API gateway and token relay in Go and React, with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing | MIT | [GitHub](https://github.com/ai-dashboad/ai-panel) |
 
 ---
 
