@@ -113,6 +113,7 @@
 
 | Resource | Description |
 |----------|-------------|
+| [vLLM model loading troubleshooting](https://www.celebrains.co.uk/guides/vllm-model-loading-troubleshooting/) | Check Docker logs, model paths, GPU memory and the local API when a vLLM container fails to start. Published by Celebrains, the maker of LLM Manager. |
 | [Dify Hosting Guide](https://dify-hosting.com) | Complete deployment guides for Dify on Hetzner, DigitalOcean, and other VPS providers — from Docker setup to reverse proxy configuration |
 | [Best VPS for AI Workloads](https://bestvpsfor.com) | Benchmark comparisons of VPS providers for LLM inference — token/second benchmarks, cost-per-query analysis |
 | [Self-Host VPS Guide](https://selfhostvps.com) | Step-by-step tutorials for self-hosting Dify, Coolify, n8n, Nextcloud, and more on your own VPS — from initial setup to production deployment |
