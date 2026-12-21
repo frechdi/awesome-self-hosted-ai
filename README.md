@@ -26,6 +26,7 @@
 | [LocalAI](https://localai.io) | Drop-in OpenAI API replacement that runs models locally — supports LLaMA, Whisper, Stable Diffusion | MIT | [GitHub](https://github.com/mudler/LocalAI) |
 | [llama.cpp](https://github.com/ggerganov/llama.cpp) | Pure C++ LLM inference — runs on CPU with quantization, the engine behind Ollama and LM Studio | MIT | [GitHub](https://github.com/ggerganov/llama.cpp) |
 | [vLLM](https://vllm.ai) | High-throughput LLM serving with PagedAttention — production-grade GPU inference | Apache-2.0 | [GitHub](https://github.com/vllm-project/vllm) |
+| [AX Engine SGLang](https://github.com/defai-digital/ax-engine-sglang) | SGLang add-on for DFlash2 state replay on supported NVIDIA CUDA GPUs and compatible hybrid models | Apache-2.0 | [GitHub](https://github.com/defai-digital/ax-engine-sglang) |
 | [Jan](https://jan.ai) | Open-source desktop AI assistant — local models, no cloud, no data collection | AGPL-3.0 | [GitHub](https://github.com/janhq/jan) |
 | [GPT4All](https://www.nomic.ai/gpt4all) | Cross-platform local AI — runs on consumer hardware, supports dozens of models | MIT | [GitHub](https://github.com/nomic-ai/gpt4all) |
 | [AnythingLLM](https://useanything.com) | Full-stack local AI platform — document Q&A, agents, multi-user, and API | MIT | [GitHub](https://github.com/Mintplex-Labs/anything-llm) |
