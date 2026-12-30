@@ -75,6 +75,7 @@
 | [Langfuse](https://langfuse.com) | Open-source LLM observability — traces, evals, prompt management, and cost tracking | MIT | [GitHub](https://github.com/langfuse/langfuse) |
 | [Phoenix (Arize)](https://phoenix.arize.com) | AI observability for LLMs and ML models — experiment tracking and hallucination detection | Elastic-2.0 | [GitHub](https://github.com/Arize-ai/phoenix) |
 | [PromptLayer](https://promptlayer.com) | Prompt versioning, A/B testing, and request logging for LLM apps | Proprietary | — |
+| [NeoMundi n8n connector](https://github.com/neomundi-io/n8n-nodes-neomundi) | Replay recorded missions in self-hosted n8n; live measurements use a hosted API. | MIT | [GitHub](https://github.com/neomundi-io/n8n-nodes-neomundi) |
 
 ---
 
